@@ -2,7 +2,7 @@
 
 Code examples and sketches from my teaching and my own work at the Iceland University of the Arts (Listaháskóli Íslands, LHÍ): from the hackspace, from interactive media courses, and from the *Ideas and Technology* course in Product Design. Many were written with or for students to get an artwork's electronics or code working, so they're practical starting points rather than polished libraries.
 
-**Contents:** [Arduino](#arduino) · [Processing](#processing) · [p5.js](#p5js) · [Other tools](#other-tools) · [Licence and students' work](#licence-and-students-work)
+**Contents:** [Arduino](#arduino) · [Processing](#processing) · [p5.js](#p5js) · [Ideas and Technology](#ideas-and-technology-product-design) · [Other tools](#other-tools) · [Licence and students' work](#licence-and-students-work)
 
 ## Arduino
 
@@ -197,6 +197,26 @@ Some build on [ml5.js](https://ml5js.org/) examples, and those marked Generative
 - [Inntak web page template, tidier](https://editor.p5js.org/samtrees/sketches/B2eSbBoEZ) (2024)
 
 Not listed: an interactive typeface grown from L-systems, developed with a student over many versions in 2024–25, where letters branch as you type, with controls for stroke weight and stored random angles. It's the student's project, so the sketches aren't shared here.
+
+## Ideas and Technology (Product Design)
+
+Student projects from the *Ideas and Technology* course, documented by their makers on Instructables. Some of the Arduino examples above were written for them. **[See them with videos on the showcase page](https://samtreesandbushes.github.io/student-support/).**
+
+### 2024
+
+- [Fly Simulator (Fly Empathy Generator)](https://www.instructables.com/Fly-Simulator-Fly-Empathy-Generator/) by erlalindgud: a wearable fly suit for seeing the world as a housefly does
+- [If a Root Hides Before You Tear It, Was It Ever There](https://www.instructables.com/If-a-Root-Hides-Before-You-Tear-It-Was-It-Ever-The/) by idunnlilja: a root in a concrete slab that rolls back under when you reach for it
+- [THE MOSSPIT](https://www.instructables.com/THE-MOSSPIT/) by realpopefrancis: moss played as an instrument through a Makey Makey
+- [Fairy RingsTopia](https://www.instructables.com/Fairy-RingsTopia/) by ingibjorg_a: an interactive fairy ring of mushrooms
+- [Earth-sculpter](https://www.instructables.com/Earth-sculpter/) by katlamargret: a machine that squeezes mud into sculptures
+
+### 2019
+
+- [Expanding Mound](https://www.instructables.com/Expanding-Mound/) by aggimu: a mossy mound that expands and lights up as you come close
+- [The Crying Rock](https://www.instructables.com/The-Crying-Rock/) by kristinsverr: a lava rock that cries when it hears a sound
+- [Moving Moss](https://www.instructables.com/Moving-Moss/) by margretkatrin: moss that moves toward your hand and seems to breathe
+- [Two Player Robo Putting](https://www.instructables.com/Two-Player-Robo-Putting/) by Daði14: a two-player mini-golf course with motorised obstacles
+- [Vibrating Painting](https://www.instructables.com/Vibrating-Painting/) by ElínK6: a small landscape painting that shakes on the wall
 
 ## Other tools
 
