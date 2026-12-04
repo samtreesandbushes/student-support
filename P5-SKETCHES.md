@@ -152,3 +152,7 @@ The student projects at the end were made with or for students for their own wor
 - [Student H: motion-activated video](https://editor.p5js.org/samtrees/sketches/b5VjBkKM1) (2025)
 - [Inntak course web page](https://editor.p5js.org/samtrees/sketches/4H8eOdZ7xj) (2024)
 - [Inntak web page template, tidier](https://editor.p5js.org/samtrees/sketches/B2eSbBoEZ) (2024)
+
+## Not listed
+
+- An interactive typeface grown from L-systems, developed with a student over many versions in 2024–25: letters branch as you type, with controls for stroke weight and stored random angles. It's the student's project, so the sketches aren't shared here.
