@@ -1,6 +1,6 @@
 # Creative coding and physical computing
 
-Code examples and sketches from my teaching and my own work, mostly from the hackspace at the Iceland University of the Arts. Many were written with or for students to get an artwork's electronics or code working, so they're practical starting points rather than polished libraries.
+Code examples and sketches from my teaching and my own work at the Iceland University of the Arts (Listaháskóli Íslands, LHÍ): from the hackspace, from interactive media courses, and from the *Ideas and Technology* course in Product Design. Many were written with or for students to get an artwork's electronics or code working, so they're practical starting points rather than polished libraries.
 
 **Contents:** [Arduino](#arduino) · [Processing](#processing) · [p5.js](#p5js) · [Other tools](#other-tools) · [Licence and students' work](#licence-and-students-work)
 
