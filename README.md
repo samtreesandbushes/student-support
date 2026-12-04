@@ -12,6 +12,7 @@ Working examples from the hackspace at the Iceland University of the Arts. Most 
 | `PondSensor_HeadVibrator/`, `PondSensor_SmallVibrationMotors/` | Pond-dipping sensor driving vibration motors (two versions) |
 | `smoothFlexServo/` | Flex sensor controlling a servo, with smoothed readings |
 | `SturlaSandman001/` | Servo sweep for a kinetic sculpture |
+| `SolbjortChairSketch/` | Two servos taking turns to press buttons on a chair, with random pauses |
 | `screamingMan/`, `ka03_sample_code/` | Servo plus DC motor control for an animated figure |
 | `SOUND module tests arduino/` | Playing MP3s from a Catalex serial MP3 player module, with test sound files |
 | `thermal printer/handwriting_test/` | Printing a bitmap (scanned handwriting) on an Adafruit thermal printer, plus Adafruit's Processing sketch for converting images to printer format |

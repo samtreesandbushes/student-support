@@ -17,6 +17,7 @@ These keep their original authors and licences, and are **not** covered by the M
 | Motor, water-sensor and pond-sensor sketches | Start from the [Adafruit Motor Shield V2 library](https://github.com/adafruit/Adafruit_Motor_Shield_V2_Library) examples |
 | `thermal printer/` | Uses the [Adafruit Thermal Printer library](https://github.com/adafruit/Adafruit-Thermal-Printer-Library); `handwriting_output.pde` is Adafruit's image-conversion sketch |
 | `SturlaSandman001/` | Based on the Arduino *Sweep* example by BARRAGAN, modified by Scott Fitzgerald (public domain) |
+| `SolbjortChairSketch/` | Built on the *Sweep* example from Arduino's [Servo library](https://github.com/arduino-libraries/Servo); wiring diagrams from that example, made with Fritzing |
 | `ultrasonic_controlled_motor/` | Uses the HCSR04 ultrasonic sensor library |
 | `SOUND module tests arduino/` | Commands from the Catalex serial MP3 player datasheet; the sound files are test material, not licensed for reuse |
 | `computer vision/` | Several sketches are Daniel Shiffman's examples from *Learning Processing* (credited in the code); face tracking uses [OpenCV for Processing](https://github.com/atduskgreg/opencv-processing) by Greg Borenstein and OpenCV's Haar cascade file (Intel licence, included in the file) |
