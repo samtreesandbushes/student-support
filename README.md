@@ -29,6 +29,8 @@ Working examples from the hackspace at the Iceland University of the Arts. Most 
 
 Each folder contains an `index.html` you can open in a browser or paste into the [p5.js web editor](https://editor.p5js.org/).
 
+More small p5.js teaching examples (mouse clicks, mouseover, sound) run live in the browser in my [OpenProcessing curation](https://openprocessing.org/curation/91417).
+
 | Folder | What it does |
 |---|---|
 | `Earthquake_controlled_rabbit_with_spoken_word_*/` | Live USGS earthquake data animating an image, with speech synthesis |
