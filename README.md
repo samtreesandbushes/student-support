@@ -38,6 +38,7 @@ More small p5.js teaching examples (mouse clicks, mouseover, sound) run live in 
 | `Randomised_iNaturalist_gallery_*/` | Randomised full-screen gallery of photos (iNaturalist images saved in `assets/`) |
 | `Simple_mouse_controlled_video_blur_*/` | Webcam feed with a mouse-controlled blur |
 | `replaceable_box_scripture_*/` | Text where random words are swapped every few seconds using RiTa |
+| `Spinning_3D_model_with_text/` | A 3D model (for example a 3D scan) spinning beside a block of text, in WEBGL |
 
 ## Other tools
 
