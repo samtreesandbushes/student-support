@@ -43,6 +43,6 @@ Each folder contains an `index.html` you can open in a browser or paste into the
 | `touch designer examples/` | TouchDesigner projects, including Leap Motion particles |
 | `shoeAR/` | Spark AR face/object effect (Spark AR was discontinued in 2025) |
 
-## Credits
+## Licence
 
-Many examples start from library examples (Adafruit, Arduino, Daniel Shiffman's *Learning Processing*, the p5.js reference) and keep their original credits in the code. Student project names are kept in folder names where the code was written for their work.
+Sam's own code is [MIT](LICENSE) licensed. Students' work stays theirs, and code adapted from libraries and other people keeps its original licence; full credits are in [CREDITS.md](CREDITS.md).
