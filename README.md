@@ -6,13 +6,13 @@ Working examples from the hackspace at the Iceland University of the Arts. Most 
 
 | Folder | What it does |
 |---|---|
-| `DCMotorTest_Francisco/` | Drives a DC motor with the Adafruit Motor Shield v2 |
+| `DCMotorTest/` | Drives a DC motor with the Adafruit Motor Shield v2 |
 | `ultrasonic_controlled_motor/` | Motor speed controlled by an HC-SR04 ultrasonic distance sensor |
 | `WaterSensor4VibrationMotors/` | Water sensor on an analog pin switching vibration motors via the Motor Shield |
 | `PondSensor_HeadVibrator/`, `PondSensor_SmallVibrationMotors/` | Pond-dipping sensor driving vibration motors (two versions) |
 | `smoothFlexServo/` | Flex sensor controlling a servo, with smoothed readings |
-| `SturlaSandman001/` | Servo sweep for a kinetic sculpture |
-| `SolbjortChairSketch/` | Two servos taking turns to press buttons on a chair, with random pauses |
+| `ServoSweepSculpture/` | Servo sweep for a kinetic sculpture |
+| `ChairButtonServos/` | Two servos taking turns to press buttons on a chair, with random pauses |
 | `screamingMan/`, `ka03_sample_code/` | Servo plus DC motor control for an animated figure |
 | `SOUND module tests arduino/` | Playing MP3s from a Catalex serial MP3 player module, with test sound files |
 | `thermal printer/handwriting_test/` | Printing a bitmap (scanned handwriting) on an Adafruit thermal printer, plus Adafruit's Processing sketch for converting images to printer format |
@@ -47,6 +47,10 @@ More small p5.js teaching examples (mouse clicks, mouseover, sound) run live in 
 | `touch designer examples/` | TouchDesigner projects, including Leap Motion particles |
 | `shoeAR/` | Spark AR face/object effect (Spark AR was discontinued in 2025) |
 
-## Licence
+## Licence and students' work
 
-Sam's own code is [MIT](LICENSE) licensed. Students' work stays theirs, and code adapted from libraries and other people keeps its original licence; full credits are in [CREDITS.md](CREDITS.md).
+Many of these examples were made with or for students, for their own artworks. That work is **not** openly licensed: it stays with the people who made it, and is shared here only so others can learn from it.
+
+Code I wrote myself is [MIT](LICENSE) licensed, and code adapted from libraries and other people keeps its original licence; details are in [CREDITS.md](CREDITS.md).
+
+If your work is here and you would like it removed, or credited differently, please [open an issue](../../issues) and I'll sort it out.

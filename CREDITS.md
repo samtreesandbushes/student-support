@@ -1,12 +1,12 @@
 # Licences and credits
 
-## Sam's own work
-
-Code written by Sam Rees is released under the [MIT License](LICENSE). Use, change and share it freely.
-
 ## Students' work
 
-Some examples were written with or by students for their own artworks (for example `DCMotorTest_Francisco/`, `PondSensor_*/` and `SturlaSandman001/`). Their parts remain theirs and are not covered by the MIT License. Please ask before reusing them beyond learning from them.
+Many examples were made with or for students, for their own artworks. That work is not openly licensed: it stays with the people who made it and is shared only for learning. If your work is here and you would like it removed or credited differently, please open an issue on this repository.
+
+## Sam's own work
+
+Code written by Sam Rees alone is released under the [MIT License](LICENSE).
 
 ## Work by others
 
@@ -16,8 +16,8 @@ These keep their original authors and licences, and are **not** covered by the M
 |---|---|
 | Motor, water-sensor and pond-sensor sketches | Start from the [Adafruit Motor Shield V2 library](https://github.com/adafruit/Adafruit_Motor_Shield_V2_Library) examples |
 | `thermal printer/` | Uses the [Adafruit Thermal Printer library](https://github.com/adafruit/Adafruit-Thermal-Printer-Library); `handwriting_output.pde` is Adafruit's image-conversion sketch |
-| `SturlaSandman001/` | Based on the Arduino *Sweep* example by BARRAGAN, modified by Scott Fitzgerald (public domain) |
-| `SolbjortChairSketch/` | Built on the *Sweep* example from Arduino's [Servo library](https://github.com/arduino-libraries/Servo); wiring diagrams from that example, made with Fritzing |
+| `ServoSweepSculpture/` | Based on the Arduino *Sweep* example by BARRAGAN, modified by Scott Fitzgerald (public domain) |
+| `ChairButtonServos/` | Built on the *Sweep* example from Arduino's [Servo library](https://github.com/arduino-libraries/Servo); wiring diagrams from that example, made with Fritzing |
 | `ultrasonic_controlled_motor/` | Uses the HCSR04 ultrasonic sensor library |
 | `SOUND module tests arduino/` | Commands from the Catalex serial MP3 player datasheet; the sound files are test material, not licensed for reuse |
 | `computer vision/` | Several sketches are Daniel Shiffman's examples from *Learning Processing* (credited in the code); face tracking uses [OpenCV for Processing](https://github.com/atduskgreg/opencv-processing) by Greg Borenstein and OpenCV's Haar cascade file (Intel licence, included in the file) |
