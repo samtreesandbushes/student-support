@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideas and Technology: student projects</title>
+<meta name="description" content="Interactive landscapes and creatures made by Product Design students at the Iceland University of the Arts in the course Ideas and Technology.">
+<style>
+:root{--bg:#f3f1ec;--ink:#1d1c1a;--soft:#5f5b55;--card:#fffdf9;--line:#dcd7ce;--acc:#3f6b3a}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--ink:#ece9e3;--soft:#a8a39b;--card:#201f1c;--line:#38352f;--acc:#9cc58f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:40px max(16px,4vw) 64px}
+h1{font-size:clamp(30px,4.5vw,46px);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
+.lead{max-width:62ch;color:var(--soft);margin:0 0 8px}
+.lead a,footer a{color:var(--acc)}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:44px 0 14px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.media{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block}
+.media img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgb(0 0 0/.6);display:grid;place-items:center}
+.play::after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.media:hover .play,.media:focus-visible .play{background:var(--acc)}
+.still{aspect-ratio:16/9;width:100%;object-fit:cover;display:block;background:#ddd}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{margin:0;font-size:18px;line-height:1.25}
+.by{color:var(--soft);font-size:14px;margin:0}
+.body p{margin:0;font-size:15px}
+.body a.more{margin-top:auto;padding-top:6px;color:var(--acc);font-weight:600;font-size:14px;text-decoration:none}
+.body a.more:hover{text-decoration:underline}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--soft);font-size:14px;max-width:70ch}
+</style>
+</head>
+<body>
+<main>
+<h1>Ideas and Technology</h1>
+<p class="lead">Interactive landscapes, creatures and machines made by Product Design students at the Iceland University of the Arts (Listaháskóli Íslands) in the course <em>Ideas and Technology</em>, taught by Sam Rees. Each project is documented by its makers on Instructables, with how it was built. Press a picture to play the video.</p>
+<p class="lead">Arduino code and teaching examples, some of them used in these projects, are in the <a href="https://github.com/samtreesandbushes/student-support">student-support repository</a>.</p>
+
+<h2>2024</h2>
+<div class="grid" id="g2024"></div>
+
+<h2>2019</h2>
+<div class="grid" id="g2019"></div>
+
+<footer>
+<p>All projects belong to the students who made them and are shown here with links to their own Instructables pages. They are not openly licensed. If one of these is yours and you'd like it removed or credited differently, please <a href="https://github.com/samtreesandbushes/student-support/issues">open an issue</a>.</p>
+</footer>
+</main>
+<script>
+const P=[
+{y:2024,t:"Fly Simulator (Fly Empathy Generator)",by:"erlalindgud",u:"Fly-Simulator-Fly-Empathy-Generator",v:"FaF4KPk4qVQ",d:"A wearable fly suit, with wings and compound eyes, for seeing the world as a housefly does."},
+{y:2024,t:"If a Root Hides Before You Tear It, Was It Ever There",by:"idunnlilja",u:"If-a-Root-Hides-Before-You-Tear-It-Was-It-Ever-The",v:"98s6lTM8KD8",d:"A tree root breaking out of a concrete slab. Reach for it and it rolls back under."},
+{y:2024,t:"THE MOSSPIT",by:"realpopefrancis",u:"THE-MOSSPIT",v:"hqru9TwhTF8",d:"Patches of moss you play as an instrument, through a Makey Makey."},
+{y:2024,t:"Fairy RingsTopia",by:"ingibjorg_a",u:"Fairy-RingsTopia",v:"02Tvw28xt64",d:"An interactive fairy ring of mushrooms, drawing on the folklore around them."},
+{y:2024,t:"Earth-sculpter",by:"katlamargret",u:"Earth-sculpter",img:"img/earth-sculpter.jpg",d:"A machine that squeezes mud into forms and sculptures."},
+{y:2019,t:"Expanding Mound",by:"aggimu",u:"Expanding-Mound",v:"KmeaCMe3Fjo",d:"An ordinary-looking mossy mound that expands and lights up as you come close."},
+{y:2019,t:"The Crying Rock",by:"kristinsverr",u:"The-Crying-Rock",v:"ismxxnjW1v0",d:"A lava rock with glass eyes that cries when it hears a sound."},
+{y:2019,t:"Moving Moss",by:"margretkatrin",u:"Moving-Moss",v:"SMTZ4Zu1Lu4",d:"Moss that moves toward your hand and seems to breathe, using magnets and a motion sensor."},
+{y:2019,t:"Two Player Robo Putting",by:"Daði14",u:"Two-Player-Robo-Putting",v:"I4vOs6_I-rk",d:"A two-player mini-golf course with motorised obstacles."},
+{y:2019,t:"Vibrating Painting",by:"ElínK6",u:"Vibrating-Painting",v:"pffPInBe68U",d:"A small landscape painting that shakes on the wall."}
+];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+for(const p of P){
+  const url="https://www.instructables.com/"+p.u+"/";
+  const media=p.v?`<button class="media" type="button" data-v="${p.v}" aria-label="Play video: ${esc(p.t)}"><img src="https://i.ytimg.com/vi/${p.v}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></button>`
+                 :`<img class="still" src="${p.img}" alt="${esc(p.t)}" loading="lazy">`;
+  document.getElementById("g"+p.y).insertAdjacentHTML("beforeend",
+    `<article class="card">${media}<div class="body"><h3>${esc(p.t)}</h3><p class="by">by ${esc(p.by)}, ${p.y}</p><p>${esc(p.d)}</p><a class="more" href="${url}">How it was made, on Instructables →</a></div></article>`);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".media[data-v]");if(!b)return;
+  const f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.v+"?autoplay=1&rel=0";
+  f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.title=b.getAttribute("aria-label");
+  const w=document.createElement("div");w.className="media";w.appendChild(f);b.replaceWith(w);
+});
+</script>
+</body>
+</html>
