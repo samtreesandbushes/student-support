@@ -30,7 +30,7 @@ Working examples from the hackspace at the Iceland University of the Arts. Most 
 
 Each folder contains an `index.html` you can open in a browser or paste into the [p5.js web editor](https://editor.p5js.org/).
 
-Around 90 more of my p5.js sketches (data and sound, video, scrolling and mouseover, body and hand tracking, generative type) are listed by topic in [P5-SKETCHES.md](P5-SKETCHES.md), each linking to its live version in the p5.js web editor.
+Over 100 more of my p5.js sketches (data and sound, video, scrolling and mouseover, body and hand tracking, generative type) are listed by topic in [P5-SKETCHES.md](P5-SKETCHES.md), each linking to its live version in the p5.js web editor.
 
 More small p5.js teaching examples (mouse clicks, mouseover, sound) run live in the browser in my [OpenProcessing curation](https://openprocessing.org/curation/91417).
 
