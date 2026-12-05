@@ -8,32 +8,32 @@ Code examples and sketches from my teaching and my own work at the Iceland Unive
 
 ### Motors and servos
 
-- [DC motor test](DCMotorTest/): drives a DC motor with the Adafruit Motor Shield v2
-- [Ultrasonic-controlled motor](ultrasonic_controlled_motor/): motor speed set by an HC-SR04 distance sensor
-- [Smoothed flex sensor to servo](smoothFlexServo/): a flex sensor moving a servo, with smoothed readings
-- [Servo sweep sculpture](ServoSweepSculpture/): servo sweep for a kinetic sculpture
-- [Chair button servos](ChairButtonServos/): two servos taking turns to press buttons on a chair, with random pauses
-- [Screaming man](screamingMan/): servo plus DC motor control for an animated figure
-- [Animated figure sample code](ka03_sample_code/): servo and DC motor sample code
+- [DC motor test](examples/DCMotorTest/): drives a DC motor with the Adafruit Motor Shield v2
+- [Ultrasonic-controlled motor](examples/ultrasonic_controlled_motor/): motor speed set by an HC-SR04 distance sensor
+- [Smoothed flex sensor to servo](examples/smoothFlexServo/): a flex sensor moving a servo, with smoothed readings
+- [Servo sweep sculpture](examples/ServoSweepSculpture/): servo sweep for a kinetic sculpture
+- [Chair button servos](examples/ChairButtonServos/): two servos taking turns to press buttons on a chair, with random pauses
+- [Screaming man](examples/screamingMan/): servo plus DC motor control for an animated figure
+- [Animated figure sample code](examples/ka03_sample_code/): servo and DC motor sample code
 
 ### Sensors
 
-- [Water sensor and vibration motors](WaterSensor4VibrationMotors/): a water sensor on an analog pin switching vibration motors through the Motor Shield
-- [Pond sensor, head vibrator](PondSensor_HeadVibrator/): pond-dipping sensor driving a vibration motor
-- [Pond sensor, small vibration motors](PondSensor_SmallVibrationMotors/): the same sensor driving small vibration motors
+- [Water sensor and vibration motors](examples/WaterSensor4VibrationMotors/): a water sensor on an analog pin switching vibration motors through the Motor Shield
+- [Pond sensor, head vibrator](examples/PondSensor_HeadVibrator/): pond-dipping sensor driving a vibration motor
+- [Pond sensor, small vibration motors](examples/PondSensor_SmallVibrationMotors/): the same sensor driving small vibration motors
 
 ### Sound and printing
 
-- [MP3 module tests](SOUND%20module%20tests%20arduino/): playing MP3s from a Catalex serial MP3 player module, with test sound files
-- [Thermal printer handwriting](thermal%20printer/handwriting_test/): printing scanned handwriting on an Adafruit thermal printer, plus Adafruit's Processing sketch for converting images
+- [MP3 module tests](examples/SOUND%20module%20tests%20arduino/): playing MP3s from a Catalex serial MP3 player module, with test sound files
+- [Thermal printer handwriting](examples/thermal%20printer/handwriting_test/): printing scanned handwriting on an Adafruit thermal printer, plus Adafruit's Processing sketch for converting images
 
 ## Processing
 
-- [Leap Motion](LEAP%20MOTION/): gesture-controlled drawing, images and shapes
-- [Computer vision](computer%20vision/): OpenCV face tracking controlling drawing, images and particles; motion tracking controlling sound
-- [Eyeball controller](eyeballCONTROLLER/): eyes that follow a face seen by the webcam
-- [GENKI](GENKI/): a MIDI controller (via The MidiBus) crossfading between images
-- [GENKI goat](GENKI%20GOAT/): a second version of the MIDI image crossfader
+- [Leap Motion](examples/LEAP%20MOTION/): gesture-controlled drawing, images and shapes
+- [Computer vision](examples/computer%20vision/): OpenCV face tracking controlling drawing, images and particles; motion tracking controlling sound
+- [Eyeball controller](examples/eyeballCONTROLLER/): eyes that follow a face seen by the webcam
+- [GENKI](examples/GENKI/): a MIDI controller (via The MidiBus) crossfading between images
+- [GENKI goat](examples/GENKI%20GOAT/): a second version of the MIDI image crossfader
 
 ## p5.js
 
@@ -43,11 +43,11 @@ Some build on [ml5.js](https://ml5js.org/) examples, and those marked Generative
 
 ### In this repository
 
-- [Earthquake-controlled rabbit with spoken word](Earthquake_controlled_rabbit_with_spoken_word_2022_03_19_16_11_28/): live USGS earthquake data animating an image, with speech synthesis
-- [Randomised iNaturalist gallery](Randomised_iNaturalist_gallery_2022_03_19_16_11_11/): a randomised full-screen gallery of photos
-- [Simple mouse-controlled video blur](Simple_mouse_controlled_video_blur_2022_03_19_16_11_55/): webcam feed with a mouse-controlled blur
-- [Replaceable box scripture](replaceable_box_scripture_2022_03_19_16_12_38/): random words swapped every few seconds, using RiTa
-- [Spinning 3D model with text](Spinning_3D_model_with_text/): a 3D model (for example a 3D scan) spinning beside a block of text, in WEBGL
+- [Earthquake-controlled rabbit with spoken word](examples/Earthquake_controlled_rabbit_with_spoken_word_2022_03_19_16_11_28/): live USGS earthquake data animating an image, with speech synthesis
+- [Randomised iNaturalist gallery](examples/Randomised_iNaturalist_gallery_2022_03_19_16_11_11/): a randomised full-screen gallery of photos
+- [Simple mouse-controlled video blur](examples/Simple_mouse_controlled_video_blur_2022_03_19_16_11_55/): webcam feed with a mouse-controlled blur
+- [Replaceable box scripture](examples/replaceable_box_scripture_2022_03_19_16_12_38/): random words swapped every few seconds, using RiTa
+- [Spinning 3D model with text](examples/Spinning_3D_model_with_text/): a 3D model (for example a 3D scan) spinning beside a block of text, in WEBGL
 
 ### Data and sound
 
@@ -200,7 +200,7 @@ Not listed: an interactive typeface grown from L-systems, developed with a stude
 
 ## Ideas and Technology (Product Design)
 
-Student projects from the *Ideas and Technology* course, documented by their makers on Instructables. Some of the Arduino examples above were written for them. **[See them with videos on the showcase page](https://samtreesandbushes.github.io/student-support/).**
+Student projects from the *Ideas and Technology* course, documented by their makers on Instructables. Some of the Arduino examples above were written for them.
 
 ### 2024
 
@@ -220,8 +220,8 @@ Student projects from the *Ideas and Technology* course, documented by their mak
 
 ## Other tools
 
-- [TouchDesigner examples](touch%20designer%20examples/): TouchDesigner projects, including Leap Motion particles
-- [Shoe AR](shoeAR/): a Spark AR face and object effect (Spark AR was discontinued in 2025)
+- [TouchDesigner examples](examples/touch%20designer%20examples/): TouchDesigner projects, including Leap Motion particles
+- [Shoe AR](examples/shoeAR/): a Spark AR face and object effect (Spark AR was discontinued in 2025)
 
 ## Licence and students' work
 
